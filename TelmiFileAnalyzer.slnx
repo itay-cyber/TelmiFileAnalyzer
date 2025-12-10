@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../TelmiPluginSDK/TelmiPluginSDK.csproj" Id="391181cb-6d65-4bc5-b290-6b1ea828860c" />
+  <Project Path="Plugins/TelmiWordCounterPlugin/TelmiWordCounterPlugin.csproj" Id="351d7403-f4b4-43a5-9720-2a3d6ff371b3" />
+  <Project Path="TelmiFileAnalyzer.csproj" />
+</Solution>
